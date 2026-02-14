@@ -1,0 +1,15 @@
+Spring Boot follow convention over configuration unlike Spring Framework
+If want more control - Better to work with Spring Framework than Spring Boot 
+    as Spring Boot takes control of everything
+
+
+
+DEPENDENCY INJECTION (Spring Boot)
+
+when I dont use Spring I create objects manually. 
+
+when I create an object manually (eg Dev obj = new Dev()) then it is created inside the JVM but outside the IOC Container 
+    => spring Boot wont be able to manage and destroy the object, it is my responsibility to manage the cycle of the object
+
+fun fact: IOC container itself is an object in JVM; 
+    lets say the 'type' of the IOC container is of type 'ApplicationConext'
